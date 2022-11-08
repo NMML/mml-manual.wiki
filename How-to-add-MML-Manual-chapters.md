@@ -1,5 +1,5 @@
 To add a new chapter to the MML Manual, start by clicking "Add file" on the repo Code page, then select "Create new file".
-[[https://github.com/katie-luxa/lab-manual/tree/main/img/Create-new.JPG]]
+[[https://github.com/katie-luxa/lab-manual/tree/main/img/Create-new.jpeg]]
 
 Enter a title for the file. We have been including a number at the beginning to make it easier to organize the chapter order. Be sure to include the ".qmd" file extension.
 [[https://github.com/katie-luxa/lab-manual/tree/main/img/Edit-file.JPG]]
