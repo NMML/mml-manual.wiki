@@ -1,15 +1,15 @@
 To add a new chapter to the MML Manual, start by clicking "Add file" on the repo Code page, then select "Create new file".
-![](/img/Create-new.jpg)
+![](/img/Create-new.JPG)
 
 Enter a title for the file. We have been including a number at the beginning to make it easier to organize the chapter order. Be sure to include the ".qmd" file extension.
-![](/img/Edit-file.jpg)
+![](/img/Edit-file.JPG)
 
 Enter and format whatever text you have for the chapter. When you're done, commit the changes. Your chapter file should now appear on the repo Code page.
 
 To get the chapter to appear on the website, you'll need to edit the "_quarto.yml" file. 
-![](/img/Open-yml.jpg)
+![](/img/Open-yml.JPG)
 
 Under "chapters", add the name of your qmd file to the list. Commit the changes. 
-![](/img/Add-chapter.jpg)
+![](/img/Add-chapter.JPG)
 
 Give Github a minute or two to render the website and - voila! - your chapter should be visible! 
